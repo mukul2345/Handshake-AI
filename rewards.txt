@@ -1,0 +1,30 @@
+Oracle Run (-a oracle)
+1
+
+# CTRF Summary (from ctrf/ctrf-report.json)
+  "summary": {
+    "tests": 3,
+    "passed": 3,
+    "failed": 0,
+    "pending": 0,
+    "skipped": 0,
+    "other": 0,
+    "start": 1721500000,
+    "stop": 1721500002
+  }
+
+
+NOP Agent Run (--agent nop)
+0
+
+# CTRF Summary (from ctrf/ctrf-report.json)
+  "summary": {
+    "tests": 3,
+    "passed": 0,
+    "failed": 3,
+    "pending": 0,
+    "skipped": 0,
+    "other": 0,
+    "start": 1721500010,
+    "stop": 1721500012
+  }
